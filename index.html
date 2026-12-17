@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Áreas Deportivas - Costa del Sol</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body id="inicio">
+    <header class="cabecera">
+      <h1>Áreas Deportivas · Costa del Sol</h1>
+      <p>Guía de instalaciones y polideportivos municipales de Málaga</p>
+    </header>
+
+    <main class="principal">
+      <!-- Buscador y filtros -->
+      <section class="zona-busqueda">
+        <input
+          type="text"
+          id="buscador"
+          placeholder="Buscar por municipio o instalación (ej: Fuengirola, Carranque...)"
+        />
+
+        <div class="filtros">
+          <label>
+            <input type="checkbox" id="filtro-accesible" /> Acceso adaptado
+          </label>
+          <label>
+            <input type="checkbox" id="filtro-piscina" /> Con piscina
+          </label>
+          <label>
+            <input type="checkbox" id="filtro-cubierto" /> Zona cubierta
+          </label>
+        </div>
+      </section>
+
+      <!-- Tarjetas de instalaciones -->
+      <section class="contenedor-tarjetas">
+        <article
+          class="tarjeta"
+          data-accesible="si"
+          data-piscina="si"
+          data-cubierto="si"
+        >
+          <img src="img/carranque.jpg" alt="Polideportivo de Carranque" />
+          <div class="info">
+            <span class="municipio">Málaga Capital</span>
+            <h2>Polideportivo de Carranque</h2>
+            <p>
+              Complejo deportivo con pabellón cubierto, piscina y pistas
+              exteriores. Cuenta con acceso adaptado para personas con movilidad
+              reducida.
+            </p>
+            <p class="horario"><strong>Horario:</strong> L-V 08:30 - 22:00</p>
+          </div>
+        </article>
+
+        <article
+          class="tarjeta"
+          data-accesible="si"
+          data-piscina="no"
+          data-cubierto="si"
+        >
+          <img src="img/elola.jpg" alt="Polideportivo Elola" />
+          <div class="info">
+            <span class="municipio">Fuengirola</span>
+            <h2>Polideportivo Elola</h2>
+            <p>
+              Instalación municipal con pistas de fútbol, atletismo y zonas
+              cubiertas para entrenamientos.
+            </p>
+            <p class="horario"><strong>Horario:</strong> L-D 09:00 - 22:00</p>
+          </div>
+        </article>
+
+        <article
+          class="tarjeta"
+          data-accesible="si"
+          data-piscina="si"
+          data-cubierto="si"
+        >
+          <img
+            src="img/arroyo_miel.jpg"
+            alt="Polideportivo Arroyo de la Miel"
+          />
+          <div class="info">
+            <span class="municipio">Benalmádena</span>
+            <h2>Polideportivo Arroyo de la Miel</h2>
+            <p>
+              Calle Orujo, 2. Centro deportivo de referencia con piscina
+              cubierta, gimnasio y pistas polideportivas.
+            </p>
+            <p class="horario">
+              <strong>Horario:</strong> L-V 08:00 - 23:30 | S 08:00 - 21:30 | D
+              08:00 - 14:30
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="tarjeta"
+          data-accesible="si"
+          data-piscina="no"
+          data-cubierto="si"
+        >
+          <img src="img/san_miguel.jpeg" alt="Palacio San Miguel" />
+          <div class="info">
+            <span class="municipio">Torremolinos</span>
+            <h2>Palacio San Miguel</h2>
+            <p>
+              Calle Pedro Navarro Bruna, 6. Gran pabellón cubierto dentro del
+              complejo deportivo municipal.
+            </p>
+            <p class="horario">
+              <strong>Horario:</strong> L-V 08:00 - 22:00 | S 08:00 - 23:00 | D
+              08:00 - 14:00
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="tarjeta"
+          data-accesible="si"
+          data-piscina="no"
+          data-cubierto="si"
+        >
+          <img
+            src="img/gimnasio_mayores.jpg"
+            alt="Gimnasio para personas mayores"
+          />
+          <div class="info">
+            <span class="municipio">Árchez</span>
+            <h2>Gimnasio para personas mayores</h2>
+            <p>
+              Gimnasio adaptado para personas mayores y con movilidad reducida,
+              situado en la planta baja de la pista municipal.
+            </p>
+            <p class="horario"><strong>Horario:</strong> L-V 09:00 - 14:00</p>
+          </div>
+        </article>
+
+        <article
+          class="tarjeta"
+          data-accesible="si"
+          data-piscina="no"
+          data-cubierto="no"
+        >
+          <img src="img/campo_futbol.jpg" alt="Campo de fútbol en Montecorto" />
+          <div class="info">
+            <span class="municipio">Montecorto</span>
+            <h2>Campo de fútbol</h2>
+            <p>
+              Campo de fútbol al aire libre con césped artificial y acceso
+              adaptado para personas con movilidad reducida.
+            </p>
+            <p class="horario"><strong>Horario:</strong> L-D 10:00 - 21:00</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Sección de contacto -->
+      <section class="contacto">
+        <h2>Contacto y sugerencias</h2>
+        <p>¿Conoces alguna instalación que falte? Escríbenos:</p>
+        <form action="#" method="post">
+          <input type="text" placeholder="Tu nombre" required />
+          <input type="email" placeholder="Tu correo electrónico" required />
+          <textarea
+            rows="4"
+            placeholder="Escribe tu mensaje..."
+            required
+          ></textarea>
+          <button type="submit">Enviar mensaje</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Pie de página con los dos logos -->
+    <footer class="pie-pagina">
+      <div class="logos-pie">
+        <img
+          src="img/costadelsolmalaga.svg"
+          alt="Logo Costa del Sol Málaga"
+          class="logo"
+        />
+        <img
+          src="img/logo-ayuntamiento.webp"
+          alt="Logo Ayuntamiento de Málaga"
+          class="logo logo-ayto"
+        />
+      </div>
+      <p>Proyecto 1º DAM · Lenguaje de Marcas · Datos de prueba</p>
+    </footer>
+
+    <!-- Botón simple para volver arriba -->
+    <a href="#inicio" class="btn-arriba" title="Volver arriba">↑ Arriba</a>
+
+    <script src="buscador.js"></script>
+  </body>
+</html>

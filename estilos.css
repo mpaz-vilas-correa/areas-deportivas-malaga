@@ -1,0 +1,211 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e6f4fa; /* Azul muy claro */
+  color: #223344;
+  line-height: 1.5;
+}
+
+/* Cabecera */
+.cabecera {
+  background-color: #4aa3df; /* Azul claro */
+  color: #ffffff;
+  text-align: center;
+  padding: 35px 20px;
+  border-bottom: 6px solid #ffd43b; /* Amarillo sol */
+}
+
+.cabecera h1 {
+  font-size: 2rem;
+  margin-bottom: 6px;
+}
+
+/* Contenedor general */
+.principal {
+  max-width: 1050px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Buscador y checkboxes */
+.zona-busqueda {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #b8dff2;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+#buscador {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 2px solid #4aa3df;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+.filtros {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 0.95rem;
+}
+
+/* Cuadrícula de tarjetas */
+.contenedor-tarjetas { 
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /*Ancho ordenador, móvil: 1fr (las apila en una columna)*/
+  gap: 24px;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #cce6f4;
+}
+
+.tarjeta {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 4px solid #ffd43b; /* Línea amarillo sol */
+}
+
+.info {
+  padding: 18px;
+}
+
+.municipio {
+  display: inline-block;
+  background-color: #ffd43b; /* Amarillo sol */
+  color: #223344;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 3px 10px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.info h2 {
+  font-size: 1.25rem;
+  color: #1c6b9c;
+  margin-bottom: 8px;
+}
+
+.horario {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #1c6b9c;
+}
+
+/* Contacto */
+.contacto {
+  background-color: #ffffff;
+  margin-top: 40px;
+  padding: 25px;
+  border-radius: 8px;
+  border: 2px solid #b8dff2;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contacto h2 {
+  color: #1c6b9c;
+  margin-bottom: 6px;
+}
+
+.contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.contacto input,
+.contacto textarea {
+  padding: 10px;
+  border: 1px solid #99cde8;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+.contacto button {
+  background-color: #4aa3df;
+  color: #ffffff;
+  font-weight: bold;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contacto button:hover {
+  background-color: #2f8bc7;
+}
+
+/* Pie de página y logos */
+.pie-pagina {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 25px 20px;
+  margin-top: 50px;
+  border-top: 5px solid #ffd43b;
+  font-size: 0.9rem;
+  color: #556677;
+}
+
+.logos-pie {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 15px;
+}
+
+.logo {
+  height: 55px;
+  width: auto;
+}
+
+/* Quita visualmente el fondo blanco del webp sobre fondos claros */
+.logo-ayto {
+  mix-blend-mode: multiply;
+}
+
+/* Botón fijo para volver arriba */
+.btn-arriba {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #ffd43b;
+  color: #223344;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: 2px solid #4aa3df;
+}
